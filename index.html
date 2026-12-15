@@ -2357,58 +2357,154 @@ var SITE_TOPIC = 'isle_sunburst_site_9a71c4';
 var API_BASE = 'https://api.restful-api.dev/objects/';
 var K_SITE = 'isle.site', K_REV = 'isle.site.rev', K_RID = 'isle.site.rid';
 /* 本次构建的版本号：比它旧的本地缓存一律作废，保证打开就是最新文案 */
-var SITE_BUILT = 1797253210409;
+var SITE_BUILT = 1797328339841;
 
 var DEFAULT_SITE = {
-  rev: 0,
-  hero: {
-    en: 'ISLESUNBURST STUDIO',
-    lead: ['一座小岛，和它的日出。', '东西做扎实了，再拿出来。']
+  "rev": 1797328339841,
+  "hero": {
+    "en": "ISLESUNBURST STUDIO",
+    "lead": [
+      "一座小岛，和它的日出。",
+      "东西做扎实了，再拿出来。"
+    ]
   },
-  profile: {
-    short: [
-      { k: '成立', v: '2026' },
-      { k: '成员', v: '一人' },
-      { k: '状态', v: '开发中', hi: true }
+  "profile": {
+    "short": [
+      {
+        "k": "成立",
+        "v": "2026"
+      },
+      {
+        "k": "成员",
+        "v": "一人"
+      },
+      {
+        "k": "状态",
+        "v": "开发中",
+        "hi": true
+      }
     ],
-    rows: [
-      { k: '英文名', v: 'IsleSunburst Studio' },
-      { k: '成立', v: '2026' },
-      { k: '成员', v: '一人' },
-      { k: '在做', v: '一款尚未上架的作品' },
-      { k: '状态', v: '开发中' }
+    "rows": [
+      {
+        "k": "英文名",
+        "v": "IsleSunburst Studio"
+      },
+      {
+        "k": "成立",
+        "v": "2026"
+      },
+      {
+        "k": "成员",
+        "v": "一人"
+      },
+      {
+        "k": "在做",
+        "v": "一款尚未上架的作品"
+      },
+      {
+        "k": "状态",
+        "v": "开发中"
+      }
     ]
   },
-  access: { note: '四项可单独调整，不影响其他设置。' },
-  about: {
-    big: '屿旭造境想留下的，是一些安静的东西：一点光，一段路，一个可以多待一会儿的地方。',
-    p1: '白天写代码，夜里改细节。作品先要自己愿意反复玩，才会拿出去。',
-    p2: '目前没有可以公开的成品。手上的项目仍在开发，完成后会列进「项目」。'
+  "access": {
+    "note": "四项可单独调整，不影响其他设置。"
   },
-  process: {
-    note: '三个步骤，循环推进，不设固定周期。',
-    steps: [
-      { n: '01', t: '立项与原型', d: '先把核心玩法做成可运行的最小版本，确认它成立，再决定是否继续投入。' },
-      { n: '02', t: '内部测试', d: '交给不了解项目的人试玩，全程不作提示，只记录卡住与失去兴趣的位置。' },
-      { n: '03', t: '正式公布', d: '补齐内容、修完问题、准备上架材料，确认稳定后统一对外公布。' }
+  "about": {
+    "big": "屿旭造境想留下的，是一些安静的东西：一点光，一段路，一个可以多待一会儿的地方。",
+    "p1": "白天写代码，夜里改细节。作品先要自己愿意反复玩，才会拿出去。",
+    "p2": "目前没有可以公开的成品。手上的项目仍在开发，完成后会列进「项目」。"
+  },
+  "process": {
+    "note": "三个步骤，循环推进，不设固定周期。",
+    "steps": [
+      {
+        "n": "01",
+        "t": "立项与原型",
+        "d": "先把核心玩法做成可运行的最小版本，确认它成立，再决定是否继续投入。"
+      },
+      {
+        "n": "02",
+        "t": "内部测试",
+        "d": "交给不了解项目的人试玩，全程不作提示，只记录卡住与失去兴趣的位置。"
+      },
+      {
+        "n": "03",
+        "t": "正式公布",
+        "d": "补齐内容、修完问题、准备上架材料，确认稳定后统一对外公布。"
+      }
     ]
   },
-  projects: {
-    note: '一个项目正在开发，暂未公开。',
-    items: [{
-      code: '01', title: '未定名', type: '开发中', state: '未上架',
-      info: [{ k: '类型', v: '未定' }, { k: '阶段', v: '开发中' }, { k: '成员', v: '一人' }, { k: '对外', v: '未公开' }]
-    }]
-  },
-  works: {
-    note: '已上架的作品会列在这里，目前为空。',
-    items: [
-      { id: 'w1', name: '待定', status: '未上架', version: '', date: '', cover: '', intro: '', meta: [], notes: [] },
-      { id: 'w2', name: '待定', status: '未上架', version: '', date: '', cover: '', intro: '', meta: [], notes: [] },
-      { id: 'w3', name: '待定', status: '未上架', version: '', date: '', cover: '', intro: '', meta: [], notes: [] }
+  "projects": {
+    "note": "一个项目正在开发，暂未公开。",
+    "items": [
+      {
+        "code": "01",
+        "title": "未定名",
+        "type": "开发中",
+        "state": "未上架",
+        "info": [
+          {
+            "k": "类型",
+            "v": "未定"
+          },
+          {
+            "k": "阶段",
+            "v": "开发中"
+          },
+          {
+            "k": "成员",
+            "v": "一人"
+          },
+          {
+            "k": "对外",
+            "v": "未公开"
+          }
+        ]
+      }
     ]
   },
-  footer: { line: 'ISLESUNBURST STUDIO' }
+  "works": {
+    "note": "已上架的作品会列在这里，目前为空。",
+    "items": [
+      {
+        "id": "w1",
+        "name": "待定",
+        "status": "未上架",
+        "version": "",
+        "date": "",
+        "cover": "",
+        "intro": "",
+        "meta": [],
+        "notes": []
+      },
+      {
+        "id": "w2",
+        "name": "待定",
+        "status": "未上架",
+        "version": "",
+        "date": "",
+        "cover": "",
+        "intro": "",
+        "meta": [],
+        "notes": []
+      },
+      {
+        "id": "w3",
+        "name": "待定",
+        "status": "未上架",
+        "version": "",
+        "date": "",
+        "cover": "",
+        "intro": "",
+        "meta": [],
+        "notes": []
+      }
+    ]
+  },
+  "footer": {
+    "line": "ISLESUNBURST STUDIO"
+  }
 };
 
 function siteClone(o) { return JSON.parse(JSON.stringify(o)); }
